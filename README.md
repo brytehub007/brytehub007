@@ -1,16 +1,19 @@
-## Hi there 👋
+I'm Bryte — a web/app developer building MVPs, dashboards and launch pages for Web3 founders.
 
-<!--
-**brytehub007/brytehub007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Stack:** React / Next.js, TypeScript, HTML, CSS, JavaScript, Supabase, Vercel
 
-Here are some ideas to get you started:
+**What I build**
+- Launch and waitlist pages that explain a product in seconds
+- Onboarding flows and estimator/calculator demos users can try before committing
+- Dashboards that make permissions, progress and status visible
+- Shareable market, debate and leaderboard pages built for distribution
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Selected work**
+- **Real estate marketplace** — full-stack web app (TypeScript)
+- **AI chatbot** — built for Android
+- I also build CGI series and Godot games, which shapes how I design product experiences people actually finish.
+
+**How I work**
+Fixed-scope paid pilot first, price on call. I mock the key screen before you commit, so you judge the work, not a pitch deck.
+
+**Contact:** X @brytedev — DMs open for builds
